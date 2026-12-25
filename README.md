@@ -4,7 +4,7 @@
   <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=aditi123-me"><img src="https://www.gitskins.com/api/section/hero?username=aditi123-me&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F223225129%3Fu%3D16542c97eb999159971d686dcbc6852ab6320526%26v%3D4" alt="aditi123-me hero visual" /></a>
 </p>
 
-**Aditi Kahar** · Frontend or full-stack engineer
+**Aditi Kahar** ·Software Enthusiasts | Graphics Developer | Unreal Engine | Unity | AI | Data science  
 
 ## About
 
